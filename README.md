@@ -8,6 +8,8 @@
    Transform research papers into visual stories
 </p>
 
+> **Fork note:** This is a fork of [rajshah6/arXivisual](https://github.com/rajshah6/arXivisual) with a set of bug fixes. See [FORK.md](FORK.md) for each change and its commit.
+
 [![arXivisual Video](frontend/public/arXivisual.mp4)](https://github.com/user-attachments/assets/5453760b-5f82-4fd1-9a77-fe8818fea059)
 
 ![arXivisual Landing Page](frontend/public/landing.jpeg)
